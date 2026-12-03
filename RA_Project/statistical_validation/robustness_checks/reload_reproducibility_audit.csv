@@ -1,0 +1,5 @@
+Model,Max_Abs_Prob_Diff,Class_Pred_0.50_Exact_Agreement_Pct,Notes
+ANN,5.885124206850278e-07,100.0,ann_test_predictions.csv stored probabilities rounded to 6 decimals; max diff <= 1e-6.
+XGBoost,2.9786682120835906e-08,100.0,Exact numerical reproduction from saved xgboost_pipeline.joblib.
+Logistic Regression,1.1102230246251565e-16,100.0,Exact machine-precision reproduction.
+Random Forest,3.3306690738754696e-16,100.0,Exact machine-precision reproduction.

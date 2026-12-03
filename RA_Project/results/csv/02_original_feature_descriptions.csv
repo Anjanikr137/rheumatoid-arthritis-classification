@@ -1,0 +1,15 @@
+Feature_Name,Clinical_Group,Data_Type,Units,Empirical_Distribution,Missing_Count,Missing_Pct,Clinical_Description
+Age,Demographic,numeric,Years,"Mean=49.91, Median=50.00, Range=[20.0, 80.0]",0,0.0,Patient age at clinical evaluation.
+Gender,Demographic,categorical,Categorical,"Male: 6,151, Female: 5,934",0,0.0,Patient biological sex.
+ESR,Numeric Laboratory,numeric,mm/hr,"Mean=24.21, Median=28.00, Range=[0.0, 49.0]",1088,9.0,"Erythrocyte Sedimentation Rate, non-specific systemic inflammation marker."
+CRP,Numeric Laboratory,numeric,mg/L,"Mean=13.33, Median=15.60, Range=[0.1, 30.0]",2417,20.0,"C-Reactive Protein, acute-phase systemic inflammatory marker."
+RF,Numeric Laboratory,numeric,IU/mL,"Mean=19.69, Median=19.20, Range=[0.0, 40.0]",1329,11.0,Rheumatoid Factor autoantibody titer.
+Anti-CCP,Numeric Laboratory,numeric,U/mL,"Mean=19.58, Median=19.00, Range=[0.0, 40.0]",3263,27.0,"Anti-Cyclic Citrullinated Peptide antibody titer, highly specific for RA."
+HLA-B27,Categorical Laboratory,categorical,Categorical,"Positive: 6,231, Negative: 3,920",1934,16.0,"Human Leukocyte Antigen B27 serotype, primarily associated with spondyloarthropathies."
+ANA,Categorical Laboratory,categorical,Categorical,"Positive: 5,248, Negative: 3,091",3746,31.0,"Antinuclear Antibodies screen, prevalent in systemic autoimmune conditions."
+Anti-Ro,Categorical Laboratory,categorical,Categorical,"Positive: 5,292, Negative: 3,893",2900,24.0,"Anti-Ro/SSA autoantibodies, associated with Sjögren's Syndrome and SLE."
+Anti-La,Categorical Laboratory,categorical,Categorical,"Positive: 5,305, Negative: 3,759",3021,25.0,"Anti-La/SSB autoantibodies, associated with Sjögren's Syndrome."
+Anti-dsDNA,Categorical Laboratory,categorical,Categorical,"Positive: 4,077, Negative: 3,295",4713,39.0,"Anti-double stranded DNA autoantibodies, highly specific for Systemic Lupus Erythematosus."
+Anti-Sm,Categorical Laboratory,categorical,Categorical,"Positive: 3,759, Negative: 3,129",5197,43.0,"Anti-Smith autoantibodies, highly specific for Systemic Lupus Erythematosus."
+C3,Numeric Laboratory,numeric,mg/dL,"Mean=131.91, Median=133.00, Range=[50.0, 205.0]",1692,14.0,"Complement Component 3, consumed in active immune-complex-mediated autoimmune flares."
+C4,Numeric Laboratory,numeric,mg/dL,"Mean=38.18, Median=38.00, Range=[5.0, 74.0]",2054,17.0,"Complement Component 4, consumed in active complement pathway activation."

@@ -1,0 +1,99 @@
+{
+  "experiment_code": "Experiment C",
+  "experiment_name": "Without ESR + CRP",
+  "framework": "PyTorch 2.15.0+cpu (deterministic CPU, single-threaded) + Keras 3.15.1 export",
+  "architecture": "Candidate A (Compact)",
+  "arch_key": "Candidate_A_Compact",
+  "use_class_weight": false,
+  "optimizer": "Adam",
+  "initial_learning_rate": 0.001,
+  "reduce_lr_on_plateau": {
+    "factor": 0.5,
+    "patience": 5,
+    "min_lr": 1e-05
+  },
+  "batch_size": 32,
+  "early_stopping": {
+    "monitor": "val_loss",
+    "patience": 15,
+    "restore_best_weights": true
+  },
+  "best_epoch": 26,
+  "total_epochs_run": 41,
+  "preprocessing": {
+    "numeric": "SimpleImputer(strategy='median') + StandardScaler() fitted on X_train_sub (7,734 rows)",
+    "categorical": "SimpleImputer(strategy='constant', fill_value='Missing') + OneHotEncoder(handle_unknown='ignore', sparse_output=False)",
+    "input_dim": 25
+  },
+  "random_seed": 42,
+  "validation_threshold_selection": {
+    "default": 0.5,
+    "selected": 0.32,
+    "rationale": "Maximized validation F1 subject to Recall >= 0.90"
+  },
+  "validation_metrics_0.50": {
+    "Threshold": 0.5,
+    "Accuracy": 0.8831437435367114,
+    "Precision": 0.7385892116182573,
+    "Recall": 0.7807017543859649,
+    "F1": 0.7590618336886994,
+    "ROC-AUC": 0.9504412672411745,
+    "PR-AUC": 0.8422137817233729,
+    "Specificity": 0.9147496617050067,
+    "LogLoss": 0.23234714567661285,
+    "Brier": 0.07743621617555618,
+    "TP": 356,
+    "FP": 126,
+    "TN": 1352,
+    "FN": 100
+  },
+  "validation_metrics_tuned": {
+    "Threshold": 0.32,
+    "Accuracy": 0.8722854188210962,
+    "Precision": 0.6704730831973899,
+    "Recall": 0.9013157894736842,
+    "F1": 0.7689429373246024,
+    "ROC-AUC": 0.9504412672411745,
+    "PR-AUC": 0.8422137817233729,
+    "Specificity": 0.8633288227334236,
+    "LogLoss": 0.23234714567661285,
+    "Brier": 0.07743621617555618,
+    "TP": 411,
+    "FP": 202,
+    "TN": 1276,
+    "FN": 45
+  },
+  "test_metrics_0.50": {
+    "Threshold": 0.5,
+    "Accuracy": 0.8833264377327266,
+    "Precision": 0.7474226804123711,
+    "Recall": 0.7631578947368421,
+    "F1": 0.7552083333333334,
+    "ROC-AUC": 0.9504754034517806,
+    "PR-AUC": 0.8441713341165272,
+    "Specificity": 0.9204114780725501,
+    "LogLoss": 0.23076395690441132,
+    "Brier": 0.07735085487365723,
+    "TP": 435,
+    "FP": 147,
+    "TN": 1700,
+    "FN": 135
+  },
+  "test_metrics_tuned": {
+    "Threshold": 0.32,
+    "Accuracy": 0.8671907323127844,
+    "Precision": 0.6627450980392157,
+    "Recall": 0.8894736842105263,
+    "F1": 0.7595505617977528,
+    "ROC-AUC": 0.9504754034517806,
+    "PR-AUC": 0.8441713341165272,
+    "Specificity": 0.8603140227395777,
+    "LogLoss": 0.23076395690441132,
+    "Brier": 0.07735085487365723,
+    "TP": 507,
+    "FP": 258,
+    "TN": 1589,
+    "FN": 63
+  },
+  "created_at": "2026-12-03T15:35:52.695157+00:00"
+}

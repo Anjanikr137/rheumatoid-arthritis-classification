@@ -1,0 +1,179 @@
+{
+  "model_name": "Logistic Regression Classifier",
+  "selected_candidate": "L2_C1.0_unweighted",
+  "random_seed": 42,
+  "input_features_count": 14,
+  "input_features": [
+    "Age",
+    "Gender",
+    "ESR",
+    "CRP",
+    "RF",
+    "Anti-CCP",
+    "HLA-B27",
+    "ANA",
+    "Anti-Ro",
+    "Anti-La",
+    "Anti-dsDNA",
+    "Anti-Sm",
+    "C3",
+    "C4"
+  ],
+  "transformed_features_count": 27,
+  "transformed_feature_names": [
+    "num__Age",
+    "num__ESR",
+    "num__CRP",
+    "num__RF",
+    "num__Anti-CCP",
+    "num__C3",
+    "num__C4",
+    "cat__Gender_Female",
+    "cat__Gender_Male",
+    "cat__HLA-B27_Missing",
+    "cat__HLA-B27_Negative",
+    "cat__HLA-B27_Positive",
+    "cat__ANA_Missing",
+    "cat__ANA_Negative",
+    "cat__ANA_Positive",
+    "cat__Anti-Ro_Missing",
+    "cat__Anti-Ro_Negative",
+    "cat__Anti-Ro_Positive",
+    "cat__Anti-La_Missing",
+    "cat__Anti-La_Negative",
+    "cat__Anti-La_Positive",
+    "cat__Anti-dsDNA_Missing",
+    "cat__Anti-dsDNA_Negative",
+    "cat__Anti-dsDNA_Positive",
+    "cat__Anti-Sm_Missing",
+    "cat__Anti-Sm_Negative",
+    "cat__Anti-Sm_Positive"
+  ],
+  "preprocessing": {
+    "numeric_features": [
+      "Age",
+      "ESR",
+      "CRP",
+      "RF",
+      "Anti-CCP",
+      "C3",
+      "C4"
+    ],
+    "numeric_strategy": "SimpleImputer(strategy='median') + StandardScaler()",
+    "categorical_features": [
+      "Gender",
+      "HLA-B27",
+      "ANA",
+      "Anti-Ro",
+      "Anti-La",
+      "Anti-dsDNA",
+      "Anti-Sm"
+    ],
+    "categorical_strategy": "SimpleImputer(strategy='constant', fill_value='Missing') + OneHotEncoder(handle_unknown='ignore', sparse_output=False)"
+  },
+  "hyperparameters": {
+    "regularization_type": "L2",
+    "C": 1.0,
+    "l1_ratio": 0.0,
+    "solver": "lbfgs",
+    "class_weight": null,
+    "max_iter": 2000,
+    "random_state": 42
+  },
+  "cross_validation_5fold_subtrain": {
+    "roc_auc_mean": 0.9563595360000446,
+    "roc_auc_std": 0.005072178934631305,
+    "pr_auc_mean": 0.8630826979879647,
+    "pr_auc_std": 0.01179438476951753
+  },
+  "training_configuration": {
+    "internal_train_size": 7734,
+    "validation_size": 1934,
+    "test_size": 2417
+  },
+  "decision_threshold": {
+    "default": 0.5,
+    "selected": 0.26,
+    "rationale": "Maximized validation F1-score among thresholds achieving RA Recall >= 90%"
+  },
+  "validation_metrics": {
+    "at_default_threshold": {
+      "Threshold": 0.5,
+      "Accuracy": 0.8934850051706308,
+      "Precision": 0.7828054298642534,
+      "Recall_Sensitivity": 0.7587719298245614,
+      "Specificity": 0.9350473612990527,
+      "F1_Score": 0.7706013363028953,
+      "ROC_AUC": 0.9575424945991503,
+      "PR_AUC": 0.8682278334241064,
+      "Log_Loss": 0.22343014446807002,
+      "TP": 346,
+      "FP": 96,
+      "TN": 1382,
+      "FN": 110,
+      "Support_RA": 456,
+      "Support_Non_RA": 1478
+    },
+    "at_selected_threshold": {
+      "Threshold": 0.26,
+      "Accuracy": 0.8836608066184074,
+      "Precision": 0.6954314720812182,
+      "Recall_Sensitivity": 0.9013157894736842,
+      "Specificity": 0.878213802435724,
+      "F1_Score": 0.7851002865329513,
+      "ROC_AUC": 0.9575424945991503,
+      "PR_AUC": 0.8682278334241064,
+      "Log_Loss": 0.22343014446807002,
+      "TP": 411,
+      "FP": 180,
+      "TN": 1298,
+      "FN": 45,
+      "Support_RA": 456,
+      "Support_Non_RA": 1478
+    }
+  },
+  "test_metrics": {
+    "at_default_threshold": {
+      "Threshold": 0.5,
+      "Accuracy": 0.8982209350434422,
+      "Precision": 0.7977941176470589,
+      "Recall_Sensitivity": 0.7614035087719299,
+      "Specificity": 0.9404439631835408,
+      "F1_Score": 0.7791741472172352,
+      "ROC_AUC": 0.9582414346640832,
+      "PR_AUC": 0.8621130320272232,
+      "Log_Loss": 0.22322925708078287,
+      "TP": 434,
+      "FP": 110,
+      "TN": 1737,
+      "FN": 136,
+      "Support_RA": 570,
+      "Support_Non_RA": 1847
+    },
+    "at_selected_threshold": {
+      "Threshold": 0.26,
+      "Accuracy": 0.8882912701696318,
+      "Precision": 0.7071823204419889,
+      "Recall_Sensitivity": 0.8982456140350877,
+      "Specificity": 0.8852192744991879,
+      "F1_Score": 0.7913446676970634,
+      "ROC_AUC": 0.9582414346640832,
+      "PR_AUC": 0.8621130320272232,
+      "Log_Loss": 0.22322925708078287,
+      "TP": 512,
+      "FP": 212,
+      "TN": 1635,
+      "FN": 58,
+      "Support_RA": 570,
+      "Support_Non_RA": 1847
+    }
+  },
+  "dependencies": {
+    "python": "3.13.4",
+    "scikit_learn": "1.9.1",
+    "pandas": "2.3.0",
+    "numpy": "2.3.0",
+    "joblib": "1.6.0"
+  },
+  "created_at": "2026-12-01T21:16:06.119457+00:00"
+}

@@ -1,0 +1,15 @@
+Category,Characteristic,Full_Cohort,Train_Split_80pct,Test_Split_20pct
+Cohort Size,Total Patient Records,"12,085 (100.0%)","9,668 (80.0%)","2,417 (20.0%)"
+Internal Validation,Sub-Train / Validation Split (80:20 of Train),—,"7,734 Sub-Train / 1,934 Val",Held-out untouched
+Binary Target,Rheumatoid Arthritis (Target_RA = 1),"2,848 (23.57%)","2,278 (23.56%)",570 (23.58%)
+Binary Target,Non-RA Comparator Cohort (Target_RA = 0),"9,237 (76.43%)","7,390 (76.44%)","1,847 (76.42%)"
+Demographics,"Age (Years, Mean ± SD [Min–Max])",49.91 ± 17.65 [20–80],49.96 ± 17.68 [20–80],49.67 ± 17.52 [20–80]
+Demographics,Gender — Female Count (%),"5,934 (49.10%)","4,741 (49.04%)","1,193 (49.36%)"
+Completeness,Complete Cases Across All 14 Features,452 (3.74%),348 (3.60%),104 (4.30%)
+Underlying Disease Composition,Rheumatoid Arthritis,"2,848 (23.57%)","2,278 (23.56%)",570 (23.58%)
+Underlying Disease Composition,Ankylosing Spondylitis,"2,127 (17.60%)","1,695 (17.53%)",432 (17.87%)
+Underlying Disease Composition,Sjögren's Syndrome,"1,852 (15.32%)","1,468 (15.18%)",384 (15.89%)
+Underlying Disease Composition,Psoriatic Arthritis,"1,783 (14.75%)","1,433 (14.82%)",350 (14.48%)
+Underlying Disease Composition,Normal,"1,604 (13.27%)","1,294 (13.38%)",310 (12.83%)
+Underlying Disease Composition,Systemic Lupus Erythematosus,"1,355 (11.21%)","1,085 (11.22%)",270 (11.17%)
+Underlying Disease Composition,Reactive Arthritis,516 (4.27%),415 (4.29%),101 (4.18%)

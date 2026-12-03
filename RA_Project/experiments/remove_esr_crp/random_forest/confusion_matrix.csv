@@ -1,0 +1,3 @@
+Regime,TN,FP,FN,TP
+Standard_0.50,1695,152,99,471
+Validation_Tuned_0.45,1645,202,58,512

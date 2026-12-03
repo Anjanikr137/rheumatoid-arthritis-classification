@@ -1,0 +1,21 @@
+{
+  "artifact_file": "calibration/random_forest_platt_calibrator.joblib",
+  "estimator_class": "sklearn.linear_model.LogisticRegression",
+  "hyperparameters": {
+    "C": 1000000.0,
+    "solver": "lbfgs",
+    "random_state": 42
+  },
+  "input_transformation": "safe_logit(p, eps=1e-6) = log(clip(p, 1e-6, 1 - 1e-6) / (1 - clip(p, 1e-6, 1 - 1e-6)))",
+  "safe_logit_eps": 1e-06,
+  "fitted_strictly_on": "Internal validation split of train.csv (N = 1,934; RA = 456, Non-RA = 1,478; random_state = 42)",
+  "test_set_used_in_fitting": false,
+  "fitted_coef": 1.5674546450834757,
+  "fitted_intercept": -0.22799856985803912,
+  "verification_test_records": 2417,
+  "verification_max_abs_diff_vs_audit_phase3": 3.3306690738754696e-16,
+  "sklearn_version": "1.9.1",
+  "joblib_version": "1.6.0",
+  "numpy_version": "2.3.0",
+  "created_at": "2026-12-03T16:19:15.499636+00:00"
+}

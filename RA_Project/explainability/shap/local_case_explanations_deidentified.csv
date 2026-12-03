@@ -1,0 +1,5 @@
+Archetype,True_Diagnosis_Class,XGBoost_Prob,RandomForest_Prob,ANN_Prob,LogisticRegression_Prob,Val_Age,Val_Gender,Val_ESR,Val_CRP,Val_RF,Val_Anti-CCP,Val_HLA-B27,Val_ANA,Val_Anti-Ro,Val_Anti-La,Val_Anti-dsDNA,Val_Anti-Sm,Val_C3,Val_C4
+Case A — Correctly Classified RA Patient (True Positive),RA (1),0.9949986934661865,0.998720031103601,0.9965947270393372,0.9779781043729109,67,Female,49.0,21.5,27.3,24.5,Negative,Missing,Negative,Negative,Negative,Missing,Missing,46.0
+Case B — Misclassified RA Patient (False Negative),RA (1),0.492898553609848,0.5411286284914377,0.140889972448349,0.12557159235584844,32,Female,32.0,26.8,21.5,Missing,Positive,Missing,Negative,Positive,Positive,Missing,119.0,60.0
+Case C — Correctly Classified Non-RA Patient (True Negative),Non-RA (0),9.026756015373394e-05,0.0,1.578998990225955e-06,0.0012399791056018881,58,Female,14.0,0.9,17.2,18.2,Positive,Positive,Missing,Positive,Missing,Missing,149.0,40.0
+Case D — Misclassified Non-RA Patient (False Positive),Non-RA (0),0.5923576951026917,0.5896307729696068,0.6634244322776794,0.8337586662882964,73,Female,36.0,26.9,39.7,Missing,Positive,Missing,Positive,Positive,Positive,Missing,167.0,46.0
