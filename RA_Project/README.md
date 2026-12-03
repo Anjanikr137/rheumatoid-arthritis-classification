@@ -23,10 +23,23 @@ A reproducible, explainable, calibrated, and statistically validated machine lea
 
 ## 2. Dataset Provenance, Record-Level Split Separation & Key Caveats
 
+<<<<<<< HEAD
 - **Source**: `12,085` anonymized records collected from one hospital and three laboratories in Iraq (`2019–2024`; Mahdi et al., *Data in Brief* 2025, `DOI: 10.1016/j.dib.2025.111623`; Harvard Dataverse `DOI: 10.7910/DVN/VM4OR3`).
 - **Target (`Target_RA`)**: `2,848` RA (`23.57%`) vs. `9,237` Non-RA (`76.43%`: Ankylosing Spondylitis `2,127`, Sjögren's `1,852`, Psoriatic Arthritis `1,783`, Normal `1,604`, SLE `1,355`, Reactive Arthritis `516`).
 - **Record-Level Split Separation & Training-Only Preprocessing (`seed = 42`)**: Record-level separation between `train.csv` (`9,668` records: `7,734` Sub-Train / `1,934` Validation) and `test.csv` (`2,417` internal held-out test records: `570` RA, `1,847` Non-RA) was verified, and all preprocessing and post-hoc calibration transformations were fitted using training/validation data only. However, unique patient-level independence cannot be verified because genuine hospital patient identifiers (MRNs) are unavailable, and repeated encounters cannot be ruled out.
 - **Strict Exclusions**: `Disease`, `Target_RA`, and positional surrogate key `patient_row_id` (not a hospital MRN) are strictly excluded from `X`.
+=======
+Four separate machine learning models will be developed in dedicated notebooks by assigned owners, ingesting the **exact same pre-split features and test cohort**:
+
+| Notebook | Model Architecture | Assigned Owner | Target Artifact Path | Target Format |
+| :--- | :--- | :--- | :--- | :--- |
+| [`05_logistic_regression.ipynb`](file:///d:/PRJ%201%20Sem%205/RA_Project/notebooks/05_logistic_regression.ipynb) | Regularized Logistic Regression (L1/L2/ElasticNet) | **Teammate 1 (Ali Zamaan)** | `models/logistic_regression/` | `.joblib` |
+| [`06_random_forest.ipynb`](file:///d:/PRJ%201%20Sem%205/RA_Project/notebooks/06_random_forest.ipynb) | Random Forest Ensemble | **Teammate 2 (Nakshtr Gupta)** | `models/random_forest/` | `.joblib` |
+| [`07_xgboost.ipynb`](file:///d:/PRJ%201%20Sem%205/RA_Project/notebooks/07_xgboost.ipynb) | Extreme Gradient Boosting (XGBoost) | **Anjani Kumar** | `models/xgboost/` | `.joblib` / JSON |
+| [`08_ann.ipynb`](file:///d:/PRJ%201%20Sem%205/RA_Project/notebooks/08_ann.ipynb) | Artificial Neural Network (MLP / Deep Feedforward) | **Anjani Kumar
+** | `models/ann/` | `.keras` + `.joblib` |
+| [`evaluation/model_comparison.ipynb`](file:///d:/PRJ%201%20Sem%205/RA_Project/evaluation/model_comparison.ipynb) | Multi-Model Benchmark & Evaluation | **All Team Members** | `evaluation/results/` | `.csv` / plots |
+>>>>>>> 334e04c18a75e9c700f6357d38d6497556164e53
 
 ---
 
